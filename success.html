@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoCash - Account Restored</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+    <style>
+        * { box-sizing: border-box; font-family: 'Inter', sans-serif; margin: 0; padding: 0; }
+        body { background-color: #ffffff; min-height: 100vh; display: flex; flex-direction: column; }
+        
+        /* Top White Section */
+        .top-section { padding: 50px 20px 30px 20px; text-align: center; background: white; }
+        .logo-text { font-size: 40px; font-weight: 800; }
+        .logo-text .eco { color: #0050A0; }
+        .logo-text .cash { color: #E31837; }
+
+        /* Wavy Blue Section */
+        .bottom-section { 
+            background-color: #1C96E8; 
+            flex-grow: 1; 
+            padding: 40px 25px; 
+            color: white; 
+            /* Creates the wave effect */
+            border-top-left-radius: 50% 40px; 
+            border-top-right-radius: 50% 40px; 
+            margin-top: -20px;
+            position: relative;
+            z-index: 1;
+        }
+
+        h1 { font-size: 28px; font-weight: 800; margin-bottom: 20px; text-align: left; }
+        p { font-size: 18px; line-height: 1.5; font-weight: 500; text-align: left; margin-bottom: 15px; }
+        
+        /* Fade out text at the bottom to match the screenshot */
+        .fade-text { position: absolute; bottom: 20px; left: 0; right: 0; height: 60px; background: linear-gradient(transparent, #1C96E8); pointer-events: none; }
+    </style>
+</head>
+<body>
+    
+    <div class="top-section">
+        <div class="logo-text"><span class="eco">Eco</span><span class="cash">Cash</span></div>
+    </div>
+
+    <div class="bottom-section">
+        <h1>Account Restored:</h1>
+        <p>Your account has been successfully restored and is ready to use.</p>
+        <p>To keep your account safe, never share your PIN, password, or OTP codes with anyone—even if they claim to be from our team.</p>
+        <p>We will never ask for</p>
+        
+        <div class="fade-text"></div>
+    </div>
+
+</body>
+</html>
